@@ -2,14 +2,14 @@
   "year": 2026,
   "from": "2026-01-01",
   "to": "2026-12-31",
-  "syncedAt": "2026-12-03T05:29:41+00:00",
+  "syncedAt": "2026-12-04T06:16:28+00:00",
   "syncMethod": "automatico-tabella-annuale-relay",
-  "rssCheckedAt": "2026-12-03T05:30:06+00:00",
-  "sourceRows": 533,
-  "officialCount": 533,
+  "rssCheckedAt": "2026-12-04T06:16:52+00:00",
+  "sourceRows": 535,
+  "officialCount": 535,
   "manualCount": 17,
   "verifiedCount": 33,
-  "revokedCount": 151,
+  "revokedCount": 152,
   "missingCount": 0,
-  "revision": "fcc370f4f95fd4636197"
+  "revision": "687f3f552b7ff24d7bf4"
 }
