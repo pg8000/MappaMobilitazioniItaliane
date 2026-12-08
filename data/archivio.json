@@ -7,14 +7,14 @@
     "to": "2026-12-31",
     "syncedAt": "2026-12-07T17:26:51+00:00",
     "syncMethod": "automatico-tabella-annuale-relay",
-    "rssCheckedAt": "2026-12-07T17:27:30+00:00",
+    "rssCheckedAt": "2026-12-08T17:08:29+00:00",
     "sourceRows": 538,
     "officialCount": 538,
     "manualCount": 17,
     "verifiedCount": 33,
     "revokedCount": 153,
     "missingCount": 0,
-    "revision": "22c418fe91ed5f09dcee"
+    "revision": "510fe048637624e31419"
   },
   "fonti": {
     "teleclub-giugliano-20261026": {
@@ -18260,7 +18260,7 @@
       "received_at": "08/10/2026 00:02",
       "verified_at": "2026-12-07",
       "mit_guid": "8594",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": []
     },
     {
@@ -18288,7 +18288,7 @@
       "received_at": "23/11/2026 12:32",
       "verified_at": "2026-12-07",
       "mit_guid": "8663",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": []
     },
     {
@@ -18318,7 +18318,7 @@
       "received_at": "16/11/2026 10:50",
       "verified_at": "2026-12-07",
       "mit_guid": "8647",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": [
         "Calabria"
       ]
@@ -18353,7 +18353,7 @@
       "received_at": "12/11/2026 22:52",
       "verified_at": "2026-12-07",
       "mit_guid": "8645",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": [
         "Calabria"
       ]
@@ -18386,7 +18386,7 @@
       "place": "regione-sardegna",
       "map_precision": "region",
       "mit_guid": "8673",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": [
         "Sardegna"
       ]
@@ -18451,7 +18451,7 @@
       "received_at": "03/12/2026 10:02",
       "verified_at": "2026-12-07",
       "mit_guid": "8675",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": [
         "Lazio"
       ]
@@ -18516,7 +18516,7 @@
       "received_at": "03/12/2026 10:59",
       "verified_at": "2026-12-07",
       "mit_guid": "8676",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": [
         "Lazio"
       ]
@@ -18579,7 +18579,7 @@
       "received_at": "23/10/2026 11:01",
       "verified_at": "2026-12-07",
       "mit_guid": "8616",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": []
     },
     {
@@ -18612,7 +18612,7 @@
       "received_at": "05/11/2026 18:28",
       "verified_at": "2026-12-07",
       "mit_guid": "8634",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": [
         "Puglia"
       ]
@@ -18644,7 +18644,7 @@
       "received_at": "04/12/2026 17:21",
       "verified_at": "2026-12-07",
       "mit_guid": "8677",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": [
         "Toscana"
       ]
@@ -18676,7 +18676,7 @@
       "received_at": "30/11/2026 09:47",
       "verified_at": "2026-12-07",
       "mit_guid": "8669",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": [
         "Piemonte"
       ]
@@ -18708,7 +18708,7 @@
       "received_at": "05/12/2026 10:17",
       "verified_at": "2026-12-07",
       "mit_guid": "8679",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": [
         "Campania"
       ]
@@ -18738,7 +18738,7 @@
       "received_at": "22/11/2026 00:00",
       "verified_at": "2026-12-07",
       "mit_guid": "8658",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": []
     },
     {
@@ -18802,7 +18802,7 @@
       "received_at": "22/11/2026 00:02",
       "verified_at": "2026-12-07",
       "mit_guid": "8659",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": []
     },
     {
@@ -18830,7 +18830,7 @@
       "received_at": "05/12/2026 00:24",
       "verified_at": "2026-12-07",
       "mit_guid": "8678",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": []
     },
     {
@@ -18864,7 +18864,7 @@
       "received_at": "23/11/2026 12:24",
       "verified_at": "2026-12-07",
       "mit_guid": "8662",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": [
         "Campania"
       ]
@@ -18896,7 +18896,7 @@
       "received_at": "24/11/2026 16:23",
       "verified_at": "2026-12-07",
       "mit_guid": "8665",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": [
         "Liguria"
       ]
@@ -18930,7 +18930,7 @@
       "received_at": "21/11/2026 09:33",
       "verified_at": "2026-12-07",
       "mit_guid": "8651",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": []
     },
     {
@@ -18960,7 +18960,7 @@
       "received_at": "23/11/2026 11:27",
       "verified_at": "2026-12-07",
       "mit_guid": "8657",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": [
         "Campania"
       ]
@@ -18991,7 +18991,7 @@
       "received_at": "17/11/2026 18:53",
       "verified_at": "2026-12-07",
       "mit_guid": "8648",
-      "rss_seen_at": "2026-12-07T17:27:30+00:00",
+      "rss_seen_at": "2026-12-08T17:08:29+00:00",
       "regions": []
     }
   ]
